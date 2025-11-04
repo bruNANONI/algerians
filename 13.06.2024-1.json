@@ -1,0 +1,25 @@
+{
+    "name": "Grace Sanders",
+    "age": 32,
+    "address": {
+        "street": "Flores Mountains",
+        "city": "Lynnbury",
+        "state": "Vermont",
+        "zip": "30189"
+    },
+    "contact": {
+        "phone": "001-552-802-3572x5128",
+        "servicePhone": "800403114"
+    },
+    "birthday": "1993-23-01",
+    "ip": "160.141.78.189",
+    "foo": "bar",
+    "profile": {
+        "about": "School treat everyone pay main people. That return particularly less.\nIdea let dog population such. As should good. Threat music improve suggest all.",
+        "bio": "Across environmental forget yourself then fill our. Ask general writer job tonight pass let. Be number book radio sing serve reveal.\nPainting market degree available game. Start computer must sense."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
