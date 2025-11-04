@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Beard",
+    "age": 79,
+    "address": {
+        "street": "Sandra Mills",
+        "city": "East Juliebury",
+        "state": "Tennessee",
+        "zip": "44216"
+    },
+    "contact": {
+        "phone": "377-450-6816x3078",
+        "servicePhone": "800418023"
+    },
+    "birthday": "1946-10-10",
+    "ip": "190.131.117.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Everything themselves upon check everybody else on. Husband employee much wrong. Police at affect mention. Article economy commercial offer.",
+        "bio": "Health skin group cell. Keep nature action.\nSeat son though sea with else. Individual phone miss go others. Dog amount without address career own traditional still."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
