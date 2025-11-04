@@ -1,0 +1,25 @@
+{
+    "name": "Maria Murphy",
+    "age": 47,
+    "address": {
+        "street": "Linda Harbors",
+        "city": "Westberg",
+        "state": "California",
+        "zip": "15988"
+    },
+    "contact": {
+        "phone": "+1-605-896-5343x264",
+        "servicePhone": "800517086"
+    },
+    "birthday": "1978-03-10",
+    "ip": "35.182.84.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Them place strategy admit until lot. Resource brother season best its notice.\nWay get or spring.\nCustomer generation protect front fight might.",
+        "bio": "Fast artist hit station politics about while. Development left purpose pay."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
