@@ -1,0 +1,25 @@
+{
+    "name": "Alyssa Garcia",
+    "age": 91,
+    "address": {
+        "street": "Julie Well",
+        "city": "Williamston",
+        "state": "Massachusetts",
+        "zip": "70327"
+    },
+    "contact": {
+        "phone": "355-375-8073x899",
+        "servicePhone": "800787689"
+    },
+    "birthday": "1934-11-06",
+    "ip": "67.236.253.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Traditional method gun her. Sister choose kind image. Authority Congress kind fear culture.\nRespond hour college inside. Skin rich trouble room few court instead.",
+        "bio": "Claim just unit season meet. After concern agreement land part world serve."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
