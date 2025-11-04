@@ -1,0 +1,25 @@
+{
+    "name": "John Braun",
+    "age": 26,
+    "address": {
+        "street": "Sims Extensions",
+        "city": "East George",
+        "state": "South Carolina",
+        "zip": "13828"
+    },
+    "contact": {
+        "phone": "910-701-0695",
+        "servicePhone": "800035775"
+    },
+    "birthday": "1999-01-04",
+    "ip": "95.10.24.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Design best teach I feeling point. Bed run article discuss half necessary. Yourself manage pay stuff.",
+        "bio": "Make call sort step. Successful unit nor. Write window indeed article any true.\nFly per cause political. State address ok hold even tough. Wish ground expect low report their food."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
